@@ -1,8 +1,8 @@
-# Orbit Crew — Game Plan (draft v0.3)
+# Orbit Crew — Game Plan (v0.4)
 
 A whole-class, cooperative "talk-it-out" puzzle game for iPad, built for a 6th grade **executive functioning (EF) class**, with EF skills built into every part of play.
 
-> Working title: **Orbit Crew**. Other options: *Houston, We've Got This*, *Station Rescue*.
+> Title: **Orbit Crew**.
 
 ### Decisions so far
 | Question | Decision |
@@ -11,7 +11,7 @@ A whole-class, cooperative "talk-it-out" puzzle game for iPad, built for a 6th g
 | Setup | **One iPad, projected for the whole class** |
 | Who can't see the screen | Only **Mission Control**, the student with the printed manual |
 | Flight Manual (the rulebook) | Printed |
-| Setting | Classroom, executive functioning class, about 45 minutes |
+| Setting | Classroom, executive functioning class of about 13 students, about 45 minutes |
 | Round length | **5 to 10 minutes, chosen in Settings** |
 | Platform | Web app in Safari on iPad (recommended, see section 11) |
 
@@ -142,7 +142,7 @@ Power doesn't start draining until the Astronaut taps **Launch Repair**: a clear
 
 - The power drains. Systems are fixed one at a time.
 - A mistake causes a **spark** (a short circuit: a "bzzt" and a flicker) and costs some power (set in Settings). Teachers can also turn on "3 sparks = Safe Mode."
-- **Call a Hold**: just like a real launch countdown, the Calm Officer can call a hold. The power pauses for 20 seconds while **the whole class** follows the breathing circle on the projector (breathe in 4, out 4). It's a calm-down strategy, practiced together, at the moment it's needed.
+- **Call a Hold**: just like a real launch countdown, the Calm Officer can call a hold. The power pauses for three slow breaths (about 24 seconds) while **the whole class** follows the breathing circle on the projector (breathe in 4, out 4). It's a calm-down strategy, practiced together, at the moment it's needed.
 - The station announces power out loud ("Power at 50 percent," "One minute of power remaining"), so Mission Control hears the clock too.
 
 ### Step 3: Debrief (timer is soft)
@@ -254,7 +254,7 @@ The game follows "I do, we do, you do": supports are on early and switch off as 
 | Scribe + mini whiteboards | Write it down instead of remembering it | Working memory | Always on |
 | Spoken power announcements | "Power at 50 percent" | Time management | On until Pilot |
 | Hint button (costs 20 sec) | Shows one helpful tip on screen | Asking for help | On; fewer hints each stage |
-| Call a Hold | 20-second whole-class breathing pause | Calming down | Always on |
+| Call a Hold | Whole-class breathing pause (3 slow breaths) | Calming down | Always on |
 | Strategy Cards | One crew focus per round | Thinking about thinking | Always on |
 
 ### Strategy Cards (printed and in-app)
@@ -437,8 +437,10 @@ Strategy: [ SAY IT BACK ]              Did we stick to our plan?  👍 🤏 👎
 
 ---
 
-## 13. Still open
+## 13. Status
 
-1. **Title:** *Orbit Crew*, *Houston, We've Got This*, *Station Rescue*, or another name?
-2. **Class size:** about how many students? This decides which class jobs to use and how fast everyone gets a turn as Mission Control.
-3. **Where to start:** the paper prototype, or straight to the playable core?
+**Phase 1 (playable core) is built.** See the README for how to run it in class. It includes the round flow, Teacher Settings, the Crew Roster with role rotation, Power Cells, Docking Clamp, Call a Hold, the Debrief with badges, and Print Materials (Flight Manual v1, role cards, signal cards, strategy cards).
+
+**With 13 students** and all five class jobs on, each round has 8 named roles and 5 Crew members. Everyone gets a turn as Mission Control every 13 rounds, so about every 3–4 classes with 7-minute rounds.
+
+**Next (Phase 2):** Star Signal and Solar Panels, Training and Cadet mission sets, offline support, and anything the first classroom try-out shows.
