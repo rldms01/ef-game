@@ -1,5 +1,5 @@
 # ef-game
 
-**Reboot Crew**: a cooperative "talk-it-out" puzzle game for iPad that helps 6th graders practice executive functioning skills.
+**Orbit Crew** (working title): a cooperative "talk-it-out" space station puzzle game for iPad that helps 6th graders in an executive functioning class practice EF skills.
 
 - Game plan: [docs/GAME_PLAN.md](docs/GAME_PLAN.md)
