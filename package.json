@@ -1,0 +1,33 @@
+{
+  "name": "orbit-crew",
+  "version": "0.1.0",
+  "description": "Orbit Crew: a whole-class executive functioning game for one projected iPad",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rldms01/ef-game.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rldms01/ef-game/issues"
+  },
+  "homepage": "https://github.com/rldms01/ef-game#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/fredoka": "^5.3.1"
+  },
+  "private": true,
+  "type": "module"
+}

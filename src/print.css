@@ -1,0 +1,447 @@
+/* Print materials: designed for US Letter, works in black and white. */
+@page {
+  size: letter;
+  margin: 0.4in;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #d6dbe4;
+  font-family: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  color: #000;
+  font-size: 13pt;
+  line-height: 1.35;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 700;
+  margin: 0 0 0.15in;
+}
+
+.small {
+  font-size: 10pt;
+  font-weight: 400;
+}
+
+.controls {
+  max-width: 8.5in;
+  margin: 0.3in auto;
+  padding: 0.25in 0.35in;
+  background: #fff;
+  border: 3px solid #14213d;
+  border-radius: 14px;
+}
+
+.controls h1 {
+  font-size: 20pt;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 10px 0 14px;
+}
+
+.controls button {
+  font: 700 16pt 'Fredoka', sans-serif;
+  padding: 10px 26px;
+  border: 3px solid #14213d;
+  border-radius: 999px;
+  background: #ff8a3d;
+  cursor: pointer;
+}
+
+.back {
+  margin-left: 16px;
+  font-weight: 700;
+  color: #14213d;
+}
+
+.skip {
+  display: none;
+}
+
+.page {
+  position: relative;
+  width: 8.5in;
+  min-height: 11in;
+  margin: 0.3in auto;
+  padding: 0.5in 0.6in;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+/* Cover */
+.cover {
+  text-align: center;
+}
+
+.cover-pip {
+  width: 1.6in;
+  margin: 0.2in auto 0;
+}
+
+.cover-pip svg {
+  width: 100%;
+}
+
+.cover h1 {
+  font-size: 54pt;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.cover h2 {
+  font-size: 24pt;
+}
+
+.secret {
+  font-size: 15pt;
+  font-weight: 700;
+  border: 3px dashed #000;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.howto {
+  text-align: left;
+}
+
+.howto h3 {
+  font-size: 17pt;
+  margin-top: 0.25in;
+}
+
+.howto li {
+  margin-bottom: 8px;
+}
+
+.loop {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 10px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.toc td {
+  padding: 4px 14px 4px 0;
+  font-size: 14pt;
+  font-weight: 700;
+}
+
+/* Manual pages */
+.tab {
+  position: absolute;
+  right: 0;
+  width: 0.45in;
+  height: 1.1in;
+  background: #000;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font: 700 22pt 'Fredoka', sans-serif;
+  border-radius: 10px 0 0 10px;
+}
+
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 4px solid #000;
+  margin-bottom: 0.15in;
+  padding-right: 0.3in;
+}
+
+.kicker {
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.page-head h1 {
+  font-size: 34pt;
+  margin: 0;
+}
+
+.skill {
+  text-align: center;
+  border: 3px solid #000;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 11pt;
+}
+
+.skill b {
+  font-size: 15pt;
+}
+
+.looks {
+  font-size: 13pt;
+}
+
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.15in;
+}
+
+.steps li {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: 14pt;
+  margin-bottom: 9px;
+}
+
+.box {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 3px solid #000;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3in;
+}
+
+.ladder {
+  border: 3px solid #000;
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+
+.ladder-top,
+.ladder-bottom {
+  font: 700 12pt 'Fredoka', sans-serif;
+  text-align: center;
+}
+
+.rung {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 3px 0;
+  border-bottom: 2px solid #000;
+}
+
+.rung:last-of-type {
+  border-bottom: none;
+}
+
+.rung-num {
+  font: 700 16pt 'Fredoka', sans-serif;
+  width: 22px;
+}
+
+.rung-name {
+  font: 700 16pt 'Fredoka', sans-serif;
+  flex: 1;
+}
+
+.circle-me {
+  font-size: 18pt;
+  color: #888;
+}
+
+.plan-box {
+  border: 3px solid #000;
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.plan-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  font-weight: 700;
+}
+
+.blank {
+  flex: 1;
+  border-bottom: 2px solid #000;
+  height: 22px;
+}
+
+.mini-q {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border: 2px dashed #000;
+  border-radius: 8px;
+  font-size: 12pt;
+}
+
+.dock-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 8px;
+}
+
+.dock-table th {
+  text-align: left;
+  font-size: 11pt;
+  border-bottom: 3px solid #000;
+  padding: 4px;
+}
+
+.dock-table td {
+  border-bottom: 2px solid #000;
+  padding: 6px 4px;
+  font-size: 16pt;
+}
+
+.patch-cell {
+  font: 700 18pt 'Fredoka', sans-serif;
+}
+
+.patch-ring {
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  border: 5px double #000;
+  border-radius: 50%;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.arrow {
+  font-size: 20pt;
+  width: 40px;
+}
+
+.sig {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.watch {
+  margin-top: 0.15in;
+  border: 4px solid #000;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 14pt;
+  background: repeating-linear-gradient(45deg, #fff 0 14px, #eee 14px 28px);
+}
+
+.dyk {
+  font-size: 12pt;
+  margin-top: 0.15in;
+}
+
+.page footer {
+  position: absolute;
+  bottom: 0.3in;
+  left: 0.6in;
+  right: 0.6in;
+  font-size: 9pt;
+  text-align: center;
+  border-top: 1px solid #000;
+  padding-top: 4px;
+}
+
+/* Cards */
+.cards-title {
+  font-size: 22pt;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.15in;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.15in;
+}
+
+.card {
+  border: 3px dashed #000;
+  border-radius: 12px;
+  padding: 0.15in;
+  text-align: center;
+  break-inside: avoid;
+}
+
+.card h2 {
+  font-size: 17pt;
+  margin-bottom: 4px;
+}
+
+.card p {
+  font-size: 11.5pt;
+  margin: 0 0 6px;
+}
+
+.card-icon {
+  font-size: 30pt;
+}
+
+.card-skill {
+  font-weight: 700;
+  font-size: 11pt;
+}
+
+.role {
+  min-height: 2.9in;
+}
+
+.signal {
+  min-height: 2.9in;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signal-icon {
+  font-size: 64pt;
+}
+
+.strat {
+  min-height: 2.1in;
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  .page {
+    margin: 0;
+    box-shadow: none;
+    width: auto;
+    min-height: 10.2in;
+    padding: 0.1in 0.2in;
+    break-after: page;
+  }
+
+  .tab {
+    right: -0.4in;
+  }
+
+  .page footer {
+    bottom: 0;
+  }
+}
